@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+redis
+httpx
+aiodns
+tldextract
+python-whois
+pydantic
+gunicorn
